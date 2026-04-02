@@ -1,0 +1,302 @@
+local Translations = {
+    -- 主菜单 & 侧边栏
+    ["TeTraX"] = "TeTraX 辅助",
+    ["v0.5.4.3"] = "版本 v0.5.4.3",
+    ["main"] = "主页",
+    ["players"] = "玩家",
+    ["combat"] = "战斗",
+    ["magick"] = "魔法",
+    ["cash"] = "刷钱",
+    ["items"] = "物品",
+    ["Anonymous"] = "匿名用户",
+    ["anonymous"] = "匿名",
+    ["visuals"] = "视觉",
+    ["buy"] = "购买",
+    ["inventory"] = "背包",
+    ["teleport"] = "传送",
+    ["whitelist"] = "白名单",
+    ["servers"] = "服务器",
+    ["webhooks"] = "通知推送",
+
+    -- 主页(MAIN)分页
+    ["anti phone notifications"] = "屏蔽手机通知",
+    ["anti spray effects"] = "去除喷漆特效",
+    ["anti aim"] = "防瞄准",
+    ["anti void"] = "防虚空",
+    ["anti sit"] = "防坐下",
+    ["auto heal"] = "自动回血",
+    ["auto mask"] = "自动戴面具",
+    ["mask"] = "面具",
+    ["Surgeon..."] = "外科医生面具",
+    ["auto armor"] = "自动穿护甲",
+    ["armor"] = "护甲",
+    ["Light Vest"] = "轻型防弹衣",
+    ["infinite jump"] = "无限跳跃",
+    ["use jump power"] = "启用跳跃强化",
+    ["use speed modifier"] = "启用移速倍率",
+    ["field of view"] = "视野范围",
+    ["invisible"] = "隐身",
+    ["fly"] = "飞行",
+    ["fly keybind"] = "飞行快捷键",
+    ["fly speed"] = "飞行速度",
+    ["tpwalk"] = "穿墙行走",
+    ["select mode"] = "模式选择",
+    ["MoveDirect..."] = "直接移动",
+    ["tpwalk speed"] = "穿墙速度",
+    ["anti admin"] = "防管理员",
+    ["mode"] = "模式",
+    ["kick"] = "踢出",
+    ["serverhop"] = "换服务器",
+    ["anti ragdoll"] = "防布娃娃",
+
+    -- 玩家(PLAYERS)分页
+    ["select player"] = "选择玩家",
+    ["none"] = "无",
+    ["select mode"] = "模式选择",
+    ["auto teleport"] = "自动传送",
+    ["blade kill"] = "刀杀",
+    ["gun kill"] = "枪杀",
+    ["kill"] = "击杀",
+    ["loopbring"] = "循环传送",
+    ["spectate"] = "观战",
+    ["select position"] = "位置选择",
+    ["custom"] = "自定义",
+    ["hidden"] = "隐藏",
+    ["unhidden"] = "显示",
+    ["teleport"] = "传送",
+    ["auto teleport"] = "自动传送",
+    ["auto kill players [fists]"] = "自动击杀玩家[拳头]",
+    ["fists"] = "拳头",
+    ["guns"] = "枪械",
+    ["blades"] = "刀具",
+    ["select"] = "选择目标",
+    ["all"] = "全部",
+    ["nearest"] = "最近",
+    ["damage friends"] = "伤害好友",
+
+    -- 战斗(COMBAT)分页
+    ["silent aim"] = "无声自瞄",
+    ["hit part"] = "命中部位",
+    ["Head"] = "头部",
+    ["wall check"] = "穿墙检测",
+    ["fov"] = "视野框",
+    ["fov color"] = "视野框颜色",
+    ["fov size"] = "视野框大小",
+    ["kill aura"] = "击杀光环",
+    ["damage type"] = "伤害类型",
+    ["meleemeg..."] = "近战/魔法",
+    ["ignore knocked"] = "忽略倒地玩家",
+    ["health"] = "生命值",
+    ["distance"] = "攻击距离",
+    ["super punch [no delay]"] = "超级拳[无冷却]",
+    ["stomp aura"] = "踩踏光环",
+    ["grab aura"] = "抓取光环",
+    ["phone spammer"] = "电话轰炸",
+    ["force fists"] = "强制拳头",
+    ["silent block"] = "无声格挡",
+    ["rpg spammer [beta]"] = "RPG连发[测试版]",
+    ["flamethrower/acid gun spammer [beta]"] = "喷火器/酸枪连发[测试版]",
+    ["pepper spray spammer [beta]"] = "胡椒喷雾连发[测试版]",
+    ["blade aura"] = "刀光环",
+    ["select knife"] = "选择刀具",
+    ["Ninja Star"] = "忍者飞镖",
+    ["attack distance"] = "攻击距离",
+    ["rpg bot kill"] = "RPG自动杀",
+    ["gun bot kill"] = "枪械自动杀",
+    ["select gun"] = "选择枪械",
+    ["M4A1"] = "M4A1",
+
+    -- 刷钱(CASH)分页
+    ["auto craft"] = "自动制作",
+    ["auto stash"] = "自动存库",
+    ["auto sell"] = "自动出售",
+    ["sell all"] = "全部出售",
+    ["destroy nearest atm [fists]"] = "摧毁最近ATM[拳头]",
+    ["jewelry farm"] = "珠宝刷钱",
+    ["select jewelry"] = "选择珠宝",
+    ["rare"] = "稀有",
+    ["all safe farm"] = "全保险箱刷钱",
+    ["vehicle farm"] = "载具刷钱",
+    ["auto rewards"] = "自动领取奖励",
+    ["ore farm"] = "矿石刷钱",
+    ["truck farm"] = "卡车刷钱",
+    ["slot machine farm"] = "老虎机刷钱",
+    ["furniture cases farm"] = "家具箱刷钱",
+    ["airdrop farm"] = "空投刷钱",
+    ["cash farm"] = "现金刷钱",
+    ["lunar new year farm"] = "春节刷钱",
+    ["bank farm"] = "银行刷钱",
+    ["treasure farm"] = "宝藏刷钱",
+    ["farm mode"] = "刷钱模式",
+    ["afk"] = "挂机",
+    ["farming speed"] = "刷钱速度",
+    ["atm farm"] = "ATM刷钱",
+    ["atm farm position"] = "ATM刷钱位置",
+    ["atm damage"] = "ATM伤害",
+    ["instant"] = "瞬间",
+
+    -- 物品(ITEMS)分页
+    ["skip locked items"] = "跳过锁定物品",
+    ["component box"] = "组件箱",
+    ["spectral scythe"] = "幽灵镰刀",
+    ["presents & lucky block"] = "礼物&幸运方块",
+    ["money printer"] = "印钞机",
+    ["red card"] = "红卡",
+    ["blue card"] = "蓝卡",
+    ["rare gems"] = "稀有宝石",
+    ["rare items"] = "稀有物品",
+    ["locker"] = "储物柜",
+    ["delete non sellable"] = "删除不可卖物品",
+    ["delete trash gems"] = "删除垃圾宝石",
+    ["delete trash guns"] = "删除垃圾枪械",
+    ["slot count"] = "槽位数量",
+    ["auto throw airdrops"] = "自动扔空投",
+    ["equip skin"] = "装备皮肤",
+
+    -- 购买(BUY)分页
+    ["select item"] = "选择物品",
+    ["--"] = "--",
+    ["buy: Burger"] = "购买：汉堡",
+    ["auto buy: Burger"] = "自动购买：汉堡",
+    ["auto ammo"] = "自动补弹",
+
+    -- 传送(TELEPORT)分页
+    ["locations"] = "传送点",
+    ["armory1"] = "军械库1",
+    ["custom spawn"] = "自定义出生点",
+    ["set spawn pos"] = "设置出生点位置",
+
+    -- 白名单(WHITELIST)分页
+    ["add player"] = "添加玩家",
+    ["remove player"] = "移除玩家",
+    ["add nearest players"] = "添加最近玩家",
+    ["remove nearest players"] = "移除最近玩家",
+    ["clear whitelist"] = "清空白名单",
+
+    -- 通知推送(WEBHOOKS)分页
+    ["event notifications"] = "事件通知",
+    ["in order to use any of these you must have a valid discord webhook"] = "使用这些功能需要有效的Discord Webhook",
+    ["onitemadded notifications"] = "物品添加通知",
+    ["url"] = "链接",
+    ["Enter Text..."] = "输入文本...",
+    ["logging items"] = "记录物品",
+    ["Money..."] = "金钱...",
+
+    -- 其他零散项
+    ["X-FLY"] = "X-飞行",
+    ["Burger"] = "汉堡"
+}
+
+local function translateText(text)
+    if not text or type(text) ~= "string" then return text end
+    
+    if Translations[text] then
+        return Translations[text]
+    end
+    
+    for en, cn in pairs(Translations) do
+        if text:find(en) then
+            return text:gsub(en, cn)
+        end
+    end
+    
+    return text
+end
+
+local function setupTranslationEngine()
+    local success, err = pcall(function()
+        local oldIndex = getrawmetatable(game).__newindex
+        setreadonly(getrawmetatable(game), false)
+        
+        getrawmetatable(game).__newindex = newcclosure(function(t, k, v)
+            if (t:IsA("TextLabel") or t:IsA("TextButton") or t:IsA("TextBox")) and k == "Text" then
+                v = translateText(tostring(v))
+            end
+            return oldIndex(t, k, v)
+        end)
+        
+        setreadonly(getrawmetatable(game), true)
+    end)
+    
+    if not success then
+        warn("元表劫持失败:", err)
+       
+        local translated = {}
+        local function scanAndTranslate()
+            for _, gui in ipairs(game:GetService("CoreGui"):GetDescendants()) do
+                if (gui:IsA("TextLabel") or gui:IsA("TextButton") or gui:IsA("TextBox")) and not translated[gui] then
+                    pcall(function()
+                        local text = gui.Text
+                        if text and text ~= "" then
+                            local translatedText = translateText(text)
+                            if translatedText ~= text then
+                                gui.Text = translatedText
+                                translated[gui] = true
+                            end
+                        end
+                    end)
+                end
+            end
+            
+            local player = game:GetService("Players").LocalPlayer
+            if player and player:FindFirstChild("PlayerGui") then
+                for _, gui in ipairs(player.PlayerGui:GetDescendants()) do
+                    if (gui:IsA("TextLabel") or gui:IsA("TextButton") or gui:IsA("TextBox")) and not translated[gui] then
+                        pcall(function()
+                            local text = gui.Text
+                            if text and text ~= "" then
+                                local translatedText = translateText(text)
+                                if translatedText ~= text then
+                                    gui.Text = translatedText
+                                    translated[gui] = true
+                                end
+                            end
+                        end)
+                    end
+                end
+            end
+        end
+        
+        local function setupDescendantListener(parent)
+            parent.DescendantAdded:Connect(function(descendant)
+                if descendant:IsA("TextLabel") or descendant:IsA("TextButton") or descendant:IsA("TextBox") then
+                    task.wait(0.1)
+                    pcall(function()
+                        local text = descendant.Text
+                        if text and text ~= "" then
+                            local translatedText = translateText(text)
+                            if translatedText ~= text then
+                                descendant.Text = translatedText
+                            end
+                        end)
+                    end)
+                end
+            end)
+        end
+        
+        pcall(setupDescendantListener, game:GetService("CoreGui"))
+        local player = game:GetService("Players").LocalPlayer
+        if player and player:FindFirstChild("PlayerGui") then
+            pcall(setupDescendantListener, player.PlayerGui)
+        end
+        
+        while true do
+            scanAndTranslate()
+            task.wait(3)
+        end
+    end
+end
+
+task.wait(2)
+
+setupTranslationEngine()
+
+local success, err = pcall(function()
+    -- 加载TeTraX原脚本
+    local script_key="TFZBYdQBeJtLVkPALDcFgGsZsAlXYdoq";
+    loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/cb3eba9992f4d5233b9fac5e5d2ce692.lua"))()
+end)
+
+if not success then
+    warn("加载失败:", err)
+end
